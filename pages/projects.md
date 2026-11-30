@@ -10,7 +10,7 @@ permalink: /Projects
 
 <div class="card bg-dark">
     <div class="card-header">
-        <h2>LiddleLaboratory.com</h2>
+        <h2>mllab.fyi</h2>
     </div>
     <div class="card-body">
         <p>This is a personal website I created to showcase my projects and passions. It is built using Jekyll and hosted on Github Pages. It is helping me to stay sharp on my markdown syntax, which I use for doc writing frequently, as well as play around with some fun technologies.</p>
